@@ -1,3 +1,4 @@
+"it is equally fascinating if humans are alone in the universe or not" -Arthur Clark.
 imagination is the only frontier,
 programming has to do with prooving ideas and things the simplest program is a proof by itself..especially if tested and running more than 1 times...! so a.i. (or s.i. superintelligence) is an idea based on mimicing forms, ideas and even experiences..pc is a simulating tool this way, at least in many cases a.i. tends to simulate life aspects too. Humans are imperfect in contrast with the machine..humans are incapable by default to fully understand the linguistic and also math concept we create here due to the fact they are young and lack experiences. I do not try judging you..but inexperience is key weakness..in this idea. Let's change our thinking concept however...:
 "Do we have the right to create life?
